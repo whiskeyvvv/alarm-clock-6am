@@ -1,1 +1,5 @@
+[![make.fun · u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c](https://make.fun/badge/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c.svg)](https://make.fun/bounty/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c)
+[![rank](https://make.fun/badge/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c/whiskeyvvv/alarm-clock-6am/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c)
+[![reward](https://make.fun/badge/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c/whiskeyvvv/alarm-clock-6am/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c)
+
 # alarm-clock-6am
