@@ -3,8 +3,9 @@ import os
 # Fourth snooze at 6 a.m. The alarm clock stops being an appliance and
 # becomes a witness for the prosecution.
 LINE = (
-    "That was your fourth snooze. I'm not an alarm clock anymore, "
-    "I'm a witness - and we both know you're not getting up for that run. Again."
+    "Fourth snooze, so I rang inside his dream instead: watched him "
+    "get dressed in his sleep, then woke him for real. "
+    "But it's a holiday. We suffer together."
 )
 
 
