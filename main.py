@@ -4,7 +4,7 @@ import os
 # becomes a witness for the prosecution.
 LINE = (
     "That was your fourth snooze. I'm not an alarm clock anymore, "
-    "I'm a witness - and we both know you're not getting up for that run."
+    "I'm a witness - and we both know you're not getting up for that run. Again."
 )
 
 
